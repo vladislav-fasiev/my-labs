@@ -2,17 +2,14 @@
 #include <cmath>
 #include <iomanip>
 
-// Функция из первого задания
 double f(double x) {
     return x - std::cos(x);
 }
 
-// Точное значение Y(x) из второго задания
 double func_y(double x) {
     return (std::exp(x) + std::exp(-x)) / 2.0;
 }
 
-// Сумма ряда S(x) из второго задания
 double func_s(double x, double e, int &n) {
     double s = 1.0;
     double t = 1.0;
@@ -32,7 +29,6 @@ double func_s(double x, double e, int &n) {
     return s;
 }
 
-// Первое задание: метод половинного деления
 void task1() {
     double a, b, c;
     double e = 0.0001;
@@ -67,7 +63,6 @@ void task1() {
     std::cout << "Result = " << res << std::endl << std::endl;
 }
 
-// Второе задание: ряд Тейлора
 void task2() {
     double h = 0.2;
     double e = 0.000001;
