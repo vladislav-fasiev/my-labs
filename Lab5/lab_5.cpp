@@ -94,7 +94,6 @@ int main() {
     int n = 3; // fakticheskiy razmer
     int menu;
 
-    // 3 nachalnye zapisi
     strcpy(a[0].cat, "Salary");
     a[0].dohod = 50000; a[0].rashod = 15000; a[0].ostatok = 35000;
 
